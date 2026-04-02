@@ -1,0 +1,12 @@
+[package]
+name = "scalance_ping_service"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ssh2 = "0.9"
+rusqlite = { version = "0.39", features = ["bundled"] }
+chrono = "0.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+windows-service = "0.8.0"
